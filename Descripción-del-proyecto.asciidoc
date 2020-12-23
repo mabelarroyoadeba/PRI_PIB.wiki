@@ -1,4 +1,5 @@
 
+
 Este proyecto corresponde a la segunda práctica de la asignatura Tipologia y ciclo de vida de los datos del Master en Ciencia de datos de la UOC (enero 2020)
 
 Realizada de forma individual por: Mabel Arroyo
@@ -22,7 +23,7 @@ Archivos:
 
 /Data/02 Final: Aquí está el fichero después de la integración y limpieza.
 
-     * PRIPIB.csv
+     * PRI_PIB.csv
 
 
 

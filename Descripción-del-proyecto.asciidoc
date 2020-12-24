@@ -8,11 +8,11 @@ Archivos:
 
 * Readme.md: Descripción breve
 
-* PRI_PIB.pdf: Descripción del proyecto
+* PRI_PIB.pdf: Descripción del proyecto 
 
 /Código: Notebook de Jupiter con el código en Python. 
 
-      * PRI_PIB.ipynb
+      * PRI_PIB.ipynb 
       * PRI_PIB.html
 
 /Data/01 Original : en esta carpeta están los ficheros .csv sin tratar, a partir de los que se ha realizado el estudio.
@@ -23,7 +23,7 @@ Archivos:
 
 /Data/02 Final: Aquí está el fichero después de la integración y limpieza.
 
-     * PRI_PIB.csv
+     * PRI_PIB.csv (pendiente incorporar)
 
 
 

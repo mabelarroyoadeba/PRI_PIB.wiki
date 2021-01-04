@@ -20,10 +20,13 @@ Archivos:
       * Historico_Primitiva.csv: Datos sobre los resultados de los sorteos de la Primitiva desde junio 1991 a octubre de 2020.
 
       * variacion_anual_del_pib.csv: Datos desde 1971 a tercer trimestre de 2020 de los datos trimestrales de variación anual del PIB en España
+     
+      * variacion_anual_del_pib2.csv: idem que el anterior pero con las lineas de texto finales borradas
+
 
 /Data/02 Final: Aquí está el fichero después de la integración y limpieza.
 
-     * PRI_PIB.csv (pendiente incorporar)
+     * PRI_PIB.csv 
 
 
 
